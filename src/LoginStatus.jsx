@@ -12,31 +12,31 @@ function LoginStatus() {
   };
 
   return (
-    <div className="w-full max-w-md bg-slate-800/90 backdrop-blur-md rounded-2xl p-8 border border-slate-700 shadow-2xl text-center">
+    <div className="w-full max-w-sm bg-white rounded-xl border border-gray-200 shadow-sm p-6 text-center">
       {isLoggedIn ? (
         <>
-          <div className="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 flex items-center justify-center text-3xl mx-auto mb-4">
+          <div className="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xl font-bold mx-auto mb-3">
             ✓
           </div>
-          <h1 className="text-2xl font-bold text-slate-100">Welcome Back!</h1>
-          <p className="text-slate-400 text-sm mt-2 mb-6">You are successfully logged in.</p>
+          <h1 className="text-xl font-bold text-gray-800">Welcome Back!</h1>
+          <p className="text-gray-600 text-sm mt-1 mb-5">You are successfully logged in.</p>
           <button
             onClick={handleLogout}
-            className="w-full py-3.5 bg-rose-600 hover:bg-rose-500 text-white font-semibold rounded-xl shadow-lg shadow-rose-600/20 transition active:scale-95"
+            className="w-full py-2.5 bg-red-600 hover:bg-red-700 text-white font-medium text-sm rounded-lg transition"
           >
             Logout
           </button>
         </>
       ) : (
         <>
-          <div className="w-16 h-16 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 flex items-center justify-center text-3xl mx-auto mb-4">
+          <div className="w-12 h-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-xl font-bold mx-auto mb-3">
             🔒
           </div>
-          <h1 className="text-2xl font-bold text-slate-100">Welcome!</h1>
-          <p className="text-slate-400 text-sm mt-2 mb-6">Please log in to continue.</p>
+          <h1 className="text-xl font-bold text-gray-800">Welcome!</h1>
+          <p className="text-gray-600 text-sm mt-1 mb-5">Please log in to continue.</p>
           <button
             onClick={handleLogin}
-            className="w-full py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl shadow-lg shadow-indigo-600/20 transition active:scale-95"
+            className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm rounded-lg transition"
           >
             Login
           </button>

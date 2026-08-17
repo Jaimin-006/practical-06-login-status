@@ -3,7 +3,7 @@ import LoginStatus from "./LoginStatus";
 
 function App() {
   return (
-    <div className="min-h-screen bg-slate-900 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
       <LoginStatus />
     </div>
   );
